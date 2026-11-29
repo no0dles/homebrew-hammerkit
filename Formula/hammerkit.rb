@@ -7,20 +7,20 @@ class Hammerkit < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/no0dles/hammerkit/releases/download/v2.0.0/hammerkit-macos-arm64"
-      sha256 "ffb6cd4fc21736dd1fbaddadab05bfe741f40219a88c0ff185eb05ff303d14eb"
+      url "https://github.com/no0dles/hammerkit/releases/download/v2.1.0/hammerkit-macos-arm64"
+      sha256 "e7ef13446b4a39233434596c1b32d5fa29d806fd3d5f9230eb51961023920ce7"
     else
-      url "https://github.com/no0dles/hammerkit/releases/download/v2.0.0/hammerkit-macos-x64"
-      sha256 "180a997365ec094bde3dbf988fff96edc749dcbf9fab99ffb3f35eb4ec627058"
+      url "https://github.com/no0dles/hammerkit/releases/download/v2.1.0/hammerkit-macos-x64"
+      sha256 "4fe32b69a74a2198329c5ec81cc207607784e8cc17a2b480858edf5f58fba38e"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/no0dles/hammerkit/releases/download/v2.0.0/hammerkit-linux-arm64"
-      sha256 "57cb0761f77491d58caf993ec5df9dcd7d90de5f9827a67943e6153c39f187df"
+      url "https://github.com/no0dles/hammerkit/releases/download/v2.1.0/hammerkit-linux-arm64"
+      sha256 "deb7d11214f92482b695df832ef1715a2332aad87c7a3bdf3adc8f59d975e83f"
     else
-      url "https://github.com/no0dles/hammerkit/releases/download/v2.0.0/hammerkit-linux-x64"
-      sha256 "f5d30cd32aba4eafc0f909d921dd5e6aa833b81884da9e8a86c90bda45ba5ad8"
+      url "https://github.com/no0dles/hammerkit/releases/download/v2.1.0/hammerkit-linux-x64"
+      sha256 "12b737264a2023905d1b1a8f148dab6f0b089f202e79fc70509d1b3a230c0d01"
     end
   end
 
